@@ -74,7 +74,7 @@ const Portfolio=()=> {
     {
       id: 6,
       title: "Corporate Design System",
-      img: "/images/feature1.jpeg",
+      img: "/images/feature12.jpeg",
       desc: "A comprehensive design system and component library for enterprise applications.",
       techTitle: "UI/UX (Technologies Used)",
       technologies: ["Figma", "Storybook", "React", "TypeScript"],
@@ -124,7 +124,7 @@ const Portfolio=()=> {
      {
       id: 10,
       title: "Commercial Tyre",
-      img: "/images/feature16.jpeg",
+      img: "/images/feature15.jpeg",
       desc: "A specialized platform for managing commercial tyre sales, distribution, and service tracking.",
       techTitle: "Web Development(Technologies Used)",
       technologies: ["Google Ads", "Meta Ads", "SEMRush", "Ahrefs"],
@@ -250,6 +250,7 @@ const Portfolio=()=> {
     slidesToScroll: 1,
     autoplay: true,
     speed: 1000,
+    arrows:true,
     responsive: [
       { breakpoint: 1024, settings: { slidesToShow: 2 } },
       { breakpoint: 640, settings: { slidesToShow: 1 } },
@@ -302,7 +303,7 @@ const Portfolio=()=> {
         <div className="portfolio-slider1 mb-[100px]">
     <Slider {...settings}>
       {cards.map((card) => (
-        <div key={card.id} className="p-6">
+        <div key={card.id} className="p-6  mt-10">
           <div
             className="bg-[#EFEDFB] rounded-lg flex flex-col items-center gap-3 min-h-[520px] shadow-md transition-all"
             style={{
@@ -388,7 +389,7 @@ const Portfolio=()=> {
     </Slider>
     <Slider {...settings2}>
       {card2.map((card2) => (
-        <div key={card2.id} className="p-6">
+        <div key={card2.id} className="p-6  mt-10">
           <div
             className="bg-[#EFEDFB] rounded-lg flex flex-col items-center gap-3 min-h-[520px] shadow-md transition-all"
             style={{

@@ -2,7 +2,7 @@ import HomeSlider1 from "@/Components/homeSlider1"
 import HomeSlider2 from "@/Components/homeSlider2"
 import HomeSlider3 from "@/Components/homeSlider3"
 import HomeCounter from "@/Components/homeCounter"
-// import HomeGallery from "@/Components/homeGallery"
+import HomeGallery from "@/Components/homeGallery"
 import { CiFacebook, CiInstagram, CiLinkedin } from "react-icons/ci";  
 const Home = () => {
   return (
@@ -136,7 +136,7 @@ const Home = () => {
             <div className="gallery-details  container mx-auto ">
                 <h2 className='text-4xl'>Our Company Gallery</h2>
                 <p className='text-[20px] mt-2  mb-6'>Explore our comprehensive IT services through our company gallery.</p>
-            {/* <HomeGallery></HomeGallery> */}
+            <HomeGallery></HomeGallery>
             </div>
         </div>
     </section>

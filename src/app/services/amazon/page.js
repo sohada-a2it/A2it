@@ -4,6 +4,18 @@ import amazonSlider from "@/Components/amazonSlider2";
 import AmazonSlider2 from '@/Components/amazonSlider2';
 import AmazonCounter from '@/Components/amazonCounter';
 import AmazonSlider3 from "@/Components/amazonSlider3"
+import AmazonSlider4 from "@/Components/amazonSlider4"
+import SuccessCounter from "@/Components/successCounter"
+import { CgRowLast, CgSupport, CgTrending, CgShield } from "react-icons/cg";
+import { MdCenterFocusStrong } from "react-icons/md";
+import { RiGlobalFill } from "react-icons/ri";
+import { FaUserCog } from "react-icons/fa";
+import { FaSellcast } from "react-icons/fa";
+import { SiPrime } from "react-icons/si";
+import { SiContentful } from "react-icons/si";
+import { FaArrowTrendUp } from "react-icons/fa6";
+import { HiMiniUsers } from "react-icons/hi2";
+
 function page() { 
   return (
     <div>
@@ -198,8 +210,8 @@ function page() {
     </section>
 
     <section>
-      <div className="container mx-auto">
-       <div className="FBA  py-16 px-6 text-center">
+      <div className="container mx-auto text-center">
+       <div className="FBA  py-6 px-6 text-center">
   <h6 className="text-sm font-semibold text-[#0063A5] uppercase tracking-widest mb-2">
     AMAZON FBA FEATURES
   </h6>
@@ -212,6 +224,278 @@ function page() {
 </div>
 
         <AmazonSlider3></AmazonSlider3>
+      </div>
+    </section>
+
+    <section>
+      <div className="choose">
+          <div className="w-full bg-white py-16 px-6 ">
+      <h4 className='text-center text-[18px]'>WHY CHOOSE A2IT</h4>
+      <h2 className="text-3xl font-bold text-center  mb-2 text-[#0063A5]">Benefits of Our FBA Services</h2> 
+    </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+        {/* 1️⃣ Scalability */}
+        <div className="choose-card bg-white shadow-lg hover:shadow-2xl transition-all duration-300 rounded-xl p-6 text-center transform hover:-translate-y-2">
+          <div className="bg-gradient-to-tr from-blue-200 to-blue-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <CgRowLast className="text-4xl text-blue-700" />
+          </div>
+          <h2 className="text-xl font-semibold text-[#0063A5] mb-2">Scalability</h2>
+          <p className="text-gray-600 text-[15px]">
+            Grow your business effortlessly without worrying about infrastructure.
+          </p>
+        </div>
+
+        {/* 2️⃣ Reliability */}
+        <div className="choose-card bg-white shadow-lg hover:shadow-2xl transition-all duration-300 rounded-xl p-6 text-center transform hover:-translate-y-2">
+          <div className="bg-gradient-to-tr from-green-200 to-green-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <MdCenterFocusStrong className="text-4xl text-green-700" />
+          </div>
+          <h2 className="text-xl font-semibold text-[#0063A5] mb-2">Focus on Core Business</h2>
+          <p className="text-gray-600 text-[15px]">
+           Outsource logistics to concentrate on product development
+          </p>
+        </div>
+
+        {/* 3️⃣ Growth */}
+        <div className="choose-card bg-white shadow-lg hover:shadow-2xl transition-all duration-300 rounded-xl p-6 text-center transform hover:-translate-y-2">
+          <div className="bg-gradient-to-tr from-pink-200 to-pink-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <RiGlobalFill className="text-4xl text-pink-700" />
+          </div>
+          <h2 className="text-xl font-semibold text-[#0063A5] mb-2">Global Reach</h2>
+          <p className="text-gray-600 text-[15px]">
+            Access customers worldwide through Amazon's network
+          </p>
+        </div>
+
+        {/* 4️⃣ 24/7 Support */}
+        <div className="choose-card bg-white shadow-lg hover:shadow-2xl transition-all duration-300 rounded-xl p-6 text-center transform hover:-translate-y-2">
+          <div className="bg-gradient-to-tr from-yellow-200 to-orange-300 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <FaUserCog className="text-4xl text-orange-700" />
+          </div>
+          <h2 className="text-xl font-semibold text-[#0063A5] mb-2">Enhanced Customer Experience</h2>
+          <p className="text-gray-600 text-[15px]">
+            Provide fast, reliable shipping with Amazon's trusted service
+          </p>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section>
+      <div className="success">
+        <div className="container mx-auto text-center p-16">
+              <h2 className="text-xl font-semibold text-[#0063A5] mb-2">SUCCESS STORY</h2>
+          <h4 className="text-gray-600 text-[15px]">
+            Consumer Electronics Brand Scaling
+          </h4>
+          <p>Optimized product listings and efficient inventory management led to higher sales and improved customer experiences.</p>
+          <div className="success-counter">
+           <SuccessCounter></SuccessCounter>
+          </div>
+        </div>
+      </div>
+    </section>
+      <section>
+     <div className="container mx-auto text-center pb-6 px-4">
+  {/* Heading */}
+  <div className="ready mb-8">
+    <h1 className="text-4xl font-bold mb-4 text-[#0063A5]">Ready to Streamline Your FBA Operations?</h1>
+    <p className="text-lg text-gray-600 max-w-xl mx-auto">
+      Let our experts handle Amazon FBA while you focus on growing your business
+    </p>
+  </div>
+
+  {/* Buttons */}
+  <div className="flex flex-col sm:flex-row justify-center items-center gap-4 mt-6">
+    <a
+      href="#"
+      className="px-8 py-3 bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-semibold rounded-full shadow-lg hover:opacity-90 transition-opacity duration-300"
+    >
+      Start With FBA
+    </a>
+    <a
+      href="#"
+      className="px-8 py-3 border-2 border-blue-500 text-blue-500 font-semibold rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300"
+    >
+      View Case Studis
+    </a>
+  </div>
+</div>
+    </section>
+
+    <section> 
+        <div className="container mx-auto py-10">  
+          <div className="amazon-vendor text-center">
+        <p className='text-4xl text-[#0063A5] font-bold mb-2'>Amazon Vendor Central</p>
+        <h1 className='text-2xl mb-2'>Sell Smarter with Vendor Central</h1>
+        <h4 className='text-lg w-[600px] mb-2 mx-auto'>Partner directly with Amazon to scale your brand — we’ll guide you from strategy to execution for long-term growth.</h4>
+       <a href="#" className="inline-block px-6 py-3 bg-gradient-to-r from-[#0063A5] to-[#00B0F0]
+         text-white font-semibold rounded-lg shadow-md hover:opacity-90 
+         transition-all duration-300"> Get Started</a>
+      </div>
+          </div> 
+    </section> 
+
+           <section className="bg-gradient-to-br from-[#f0f7ff] to-[#ffffff] py-16 px-6">
+      <div className="max-w-6xl mx-auto text-center mb-12">
+        <h2 className="text-3xl md:text-4xl font-bold text-[#0063A5] mb-3">
+          Key Features of Vendor Central
+        </h2>
+        <p className="text-gray-600 text-[17px]">
+          Why top manufacturers and brands choose Vendor Central
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 max-w-6xl mx-auto">
+        {/* 1️⃣ Scalability */}
+        <div className="group relative p-[1px] rounded-2xl bg-gradient-to-tr from-blue-300 to-blue-600 hover:shadow-xl transition-all duration-300">
+          <div className="bg-white rounded-2xl p-6 text-center h-full hover:bg-blue-50 transition-all duration-300">
+            <div className="bg-gradient-to-tr from-blue-200 to-blue-400 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <FaSellcast className="text-4xl text-blue-700" />
+            </div>
+            <h3 className="text-lg font-semibold text-[#0063A5] mb-2">Bulk Selling</h3>
+            <p className="text-gray-600 text-[15px]">
+              Sell directly to Amazon in wholesale volumes.
+            </p>
+          </div>
+        </div>
+
+        {/* 2️⃣ Security */}
+        <div className="group relative p-[1px] rounded-2xl bg-gradient-to-tr from-green-300 to-green-600 hover:shadow-xl transition-all duration-300">
+          <div className="bg-white rounded-2xl p-6 text-center h-full hover:bg-green-50 transition-all duration-300">
+            <div className="bg-gradient-to-tr from-green-200 to-green-400 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <SiPrime className="text-4xl text-green-700" />
+            </div>
+            <h3 className="text-lg font-semibold text-[#0063A5] mb-2">Prime Eligibility</h3>
+            <p className="text-gray-600 text-[15px]">
+             Your products automatically qualify for Prime.
+            </p>
+          </div>
+        </div>
+
+        {/* 3️⃣ Profitability */}
+        <div className="group relative p-[1px] rounded-2xl bg-gradient-to-tr from-yellow-300 to-orange-500 hover:shadow-xl transition-all duration-300">
+          <div className="bg-white rounded-2xl p-6 text-center h-full hover:bg-orange-50 transition-all duration-300">
+            <div className="bg-gradient-to-tr from-yellow-200 to-orange-300 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <SiContentful className="text-4xl text-orange-700" />
+            </div>
+            <h3 className="text-lg font-semibold text-[#0063A5] mb-2">A+ Content</h3>
+            <p className="text-gray-600 text-[15px]">
+              Enhanced brand pages and product storytelling.
+            </p>
+          </div>
+        </div>
+
+        {/* 4️⃣ Growth */}
+        <div className="group relative p-[1px] rounded-2xl bg-gradient-to-tr from-pink-300 to-pink-600 hover:shadow-xl transition-all duration-300">
+          <div className="bg-white rounded-2xl p-6 text-center h-full hover:bg-pink-50 transition-all duration-300">
+            <div className="bg-gradient-to-tr from-pink-200 to-pink-400 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <FaArrowTrendUp className="text-4xl text-pink-700" />
+            </div>
+            <h3 className="text-lg font-semibold text-[#0063A5] mb-2">AMS Access</h3>
+            <p className="text-gray-600 text-[15px]">
+              Exclusive Amazon Marketing Services campaigns.
+            </p>
+          </div>
+        </div>
+
+        {/* 5️⃣ Support */}
+        <div className="group relative p-[1px] rounded-2xl bg-gradient-to-tr from-purple-300 to-purple-600 hover:shadow-xl transition-all duration-300">
+          <div className="bg-white rounded-2xl p-6 text-center h-full hover:bg-purple-50 transition-all duration-300">
+            <div className="bg-gradient-to-tr from-purple-200 to-purple-400 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <HiMiniUsers className="text-4xl text-purple-700" />
+            </div>
+            <h3 className="text-lg font-semibold text-[#0063A5] mb-2">Amazon Managed</h3>
+            <p className="text-gray-600 text-[15px]">
+              Fulfillment, service & returns handled by Amazon.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section> 
+
+    <section>
+      <div className="container mx-auto">
+        <div className="a2it text-center">
+           <h3 className="text-lg font-semibold text-[#0063A5] mb-2">Getting Started with A2IT</h3>
+            <p className="text-gray-600 text-[15px]">
+              Our step-by-step process to unlock your Vendor Central potential
+            </p>
+            <AmazonSlider4></AmazonSlider4>
+        </div>
+      </div>
+    </section>
+       <section>
+     <div className="container mx-auto text-center py-16 px-4">
+  {/* Heading */}
+  <div className="ready mb-8">
+    <h1 className="text-4xl font-bold mb-4 text-[#0063A5]">Ready to Scale with Vendor Central?</h1>
+    <p className="text-lg text-gray-600 max-w-xl mx-auto">
+      Let A2IT guide your journey to becoming one of Amazon’s trusted suppliers.
+    </p>
+  </div>
+
+  {/* Buttons */}
+  <div className=" items-center gap-4 mt-6">
+    <a
+      href="#"
+      className="px-8 py-3 bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-semibold rounded-full shadow-lg hover:opacity-90 transition-opacity duration-300"
+    >
+      Start 
+    </a> 
+  </div>
+</div>
+    </section>
+
+    <section>
+      <div className="marketing">
+        <div className="container mx-auto text-center">
+           <h1 className="text-4xl font-bold mb-4 text-[#0063A5]">Amazon Marketing Services</h1>
+    <p className="text-lg text-gray-600 max-w-xl mx-auto">
+      At A2IT, we specialize in providing comprehensive Amazon Marketing Services (AMS) that empower brands to enhance visibility, optimize product listings, and drive conversions.
+    </p>
+     <h2>Core Components of A2IT's Amazon Marketing Services</h2>
+     <div className="my-6 gap-4"> 
+           <div className="group relative p-[1px] rounded-2xl bg-gradient-to-tr from-pink-300 to-pink-600 hover:shadow-xl transition-all duration-300">
+          <div className="bg-white rounded-2xl p-6 text-center h-full hover:bg-pink-50 transition-all duration-300">
+            <div className="bg-gradient-to-tr from-pink-200 to-pink-400 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <FaArrowTrendUp className="text-4xl text-pink-700" />
+            </div>
+            <h3 className="text-lg font-semibold text-[#0063A5] mb-2">AMS Access</h3>
+            <p className="text-gray-600 text-[15px]">
+              Exclusive Amazon Marketing Services campaigns.
+            </p>
+          </div>
+        </div>
+     </div>
+    <div className="marketing-service">
+       <h2>Core Components of A2IT's Amazon Marketing Services</h2>
+<div className="flex justify-center gap-4">
+                 {/* 1️⃣ Scalability */}
+        <div className="choose-card bg-white shadow-lg hover:shadow-2xl transition-all duration-300 rounded-xl p-6 text-center transform hover:-translate-y-2">
+          <div className="bg-gradient-to-tr from-blue-200 to-blue-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <CgRowLast className="text-4xl text-blue-700" />
+          </div>
+          <h2 className="text-xl font-semibold text-[#0063A5] mb-2">Scalability</h2>
+          <p className="text-gray-600 text-[15px]">
+            Grow your business effortlessly without worrying about infrastructure.
+          </p>
+        </div>
+
+        {/* 2️⃣ Reliability */}
+        <div className="choose-card bg-white shadow-lg hover:shadow-2xl transition-all duration-300 rounded-xl p-6 text-center transform hover:-translate-y-2">
+          <div className="bg-gradient-to-tr from-green-200 to-green-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <MdCenterFocusStrong className="text-4xl text-green-700" />
+          </div>
+          <h2 className="text-xl font-semibold text-[#0063A5] mb-2">Focus on Core Business</h2>
+          <p className="text-gray-600 text-[15px]">
+           Outsource logistics to concentrate on product development
+          </p>
+        </div>
+</div>
+    </div>
+
+        </div>
       </div>
     </section>
     </div>
